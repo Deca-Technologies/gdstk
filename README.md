@@ -6,6 +6,12 @@
 [![Package Builder](https://github.com/heitzmann/gdstk/actions/workflows/publish-packages.yml/badge.svg)](https://github.com/heitzmann/gdstk/actions/workflows/publish-packages.yml)
 [![Downloads](https://img.shields.io/github/downloads/heitzmann/gdstk/total.svg)](https://github.com/heitzmann/gdstk/releases)
 
+## Deca
+
+This is Deca's local fork of GDSTK.
+The [public repository](https://github.com/heitzmann/gdstk) was archived by its owner on Oct 19, 2026, and support has been discontinued.
+We maintain this fork so we can fix any bugs we need and update it for new Python versions as required by our microlite project.
+
 > [!NOTE]
 > The last release of gdstk is 1.0.2 on Oct 19, 2026.
 > For the past few years, I've been working professsionally in the development of [PhotonForge](https://www.flexcompute.com/photonforge/), a more complete tool for photonics design automation.
